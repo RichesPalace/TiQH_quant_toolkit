@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Data (avoid committing large/private market data)
+data/
+*.csv
+*.parquet
+*.h5
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
